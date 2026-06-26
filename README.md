@@ -1,2 +1,2 @@
-# devsecops-learning
-My devsecops learning path
+# My DevSecOps Learning Journey
+Day 2: Learning Git
